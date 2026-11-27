@@ -152,7 +152,7 @@ def classify(cropped_bgr):
 # Bagian ini SENGAJA tidak diambil dari config.yaml -- lihat catatan di atas.
 # Kalau mau tuning nilai di bawah, edit langsung di sini (bukan config.yaml).
 
-cap = cv2.VideoCapture(1)
+cap = cv2.VideoCapture(0)
 
 # --- Kunci Auto Exposure & Auto White Balance ---
 # Mencegah kamera "meloncat" mengubah exposure/warna sendiri.
