@@ -152,13 +152,13 @@ def classify(cropped_bgr):
 # Bagian ini SENGAJA tidak diambil dari config.yaml -- lihat catatan di atas.
 # Kalau mau tuning nilai di bawah, edit langsung di sini (bukan config.yaml).
 
-cap = cv2.VideoCapture(0)
+cap = cv2.VideoCapture(1)
 
 # --- Kunci Auto Exposure & Auto White Balance ---
 # Mencegah kamera "meloncat" mengubah exposure/warna sendiri.
 # Sisa variasi cahaya ditangani software lewat gray_world_correction() di atas.
 cap.set(cv2.CAP_PROP_AUTO_EXPOSURE, 1)   # 1 = manual mode (0.25 di beberapa driver Windows/DirectShow)
-cap.set(cv2.CAP_PROP_EXPOSURE, -3)       # sesuaikan nilai sesuai kondisi lighting-mu
+cap.set(cv2.CAP_PROP_EXPOSURE, -4)       # sesuaikan nilai sesuai kondisi lighting
 
 cap.set(cv2.CAP_PROP_AUTO_WB, 1)         # matikan auto white balance
 cap.set(cv2.CAP_PROP_WB_TEMPERATURE, 500)  # kunci di suhu warna tertentu (Kelvin)

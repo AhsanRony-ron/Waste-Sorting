@@ -14,7 +14,7 @@ camera:
   frame_height: 1080
   auto_exposure: 0          # 1 = Manual Mode (punya webcam UGREEN kamu)
   target_fps: 30
-  exposure_time_absolute: 10   # range 1-5000, default pabrik 157
+  exposure_time_absolute: 5   # range 1-5000, default pabrik 157
   auto_wb: 0                # 0 = OFF (manual).
   wb_temperature: 4600      # range 2800-6500, aktif hanya kalau auto_wb: 0
   brightness: 0             # range -64..64
@@ -44,7 +44,7 @@ detection:
   max_aspect_ratio: 5.0
   stable_frames_needed_normal: 10
   motion_tolerance_normal: 60000
-  immediate_capture_area_ratio: 0.30
+  immediate_capture_area_ratio: 0.90
   immediate_confirm_frames: 5
 
 # --- Refresh reference frame (otomatis / manual) ---
